@@ -1,0 +1,46 @@
+{
+  "title": "MANGROVE 1.1: retrieval-augmented, generation-assisted ranking of natural-product structures from 13C and HSQC data",
+  "upload_type": "software",
+  "version": "1.1.1",
+  "language": "eng",
+  "license": "MIT",
+  "description": "<p>Core code of MANGROVE (Multi-source Annotation of Natural products by Generation, Retrieval and Ordering Via shift Estimation), version 1.1. MANGROVE proposes structures of natural products from a 13C peak list, optionally with HSQC and HMBC peaks, 1H shifts and the molecular formula. Candidates from a 13C retrieval library, two screening routes over an offline PubChem index and a PRISM generator fine-tuned on natural-product NMR data are scored with graph neural network predictions of 13C and 1H chemical shifts and reranked with XGBoost ranking models.</p><p>This archive contains the code used in the accompanying article submitted to Digital Discovery. The trained models and data files are archived separately.</p>",
+  "creators": [
+    {
+      "name": "Tran, Tu Hoai",
+      "affiliation": "Faculty of Chemistry, University of Science, Ho Chi Minh City, Viet Nam; Vietnam National University Ho Chi Minh City, Viet Nam"
+    },
+    {
+      "name": "Nguyen, Khanh Xuan",
+      "affiliation": "Faculty of Chemistry, University of Science, Ho Chi Minh City, Viet Nam; Vietnam National University Ho Chi Minh City, Viet Nam"
+    },
+    {
+      "name": "Le-Ngoc, Quoc-Huy",
+      "affiliation": "Aitomatic, Inc., Palo Alto, CA, USA"
+    },
+    {
+      "name": "Nguyen, Ngoc Diem Doan",
+      "affiliation": "Faculty of Chemistry, University of Science, Ho Chi Minh City, Viet Nam; Vietnam National University Ho Chi Minh City, Viet Nam"
+    },
+    {
+      "name": "Nguyen, Nhan Trung",
+      "affiliation": "Faculty of Chemistry, University of Science, Ho Chi Minh City, Viet Nam; Vietnam National University Ho Chi Minh City, Viet Nam"
+    },
+    {
+      "name": "Dang, Phu Hoang",
+      "affiliation": "Faculty of Chemistry, University of Science, Ho Chi Minh City, Viet Nam; Vietnam National University Ho Chi Minh City, Viet Nam",
+      "orcid": "0000-0002-4989-9315"
+    }
+  ],
+  "keywords": [
+    "natural products",
+    "NMR",
+    "structure elucidation",
+    "13C NMR",
+    "HSQC",
+    "graph neural network",
+    "learning to rank",
+    "PRISM",
+    "PubChem"
+  ]
+}

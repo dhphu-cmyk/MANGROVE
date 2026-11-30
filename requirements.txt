@@ -1,0 +1,7 @@
+numpy
+scipy
+torch
+rdkit
+xgboost
+nmrglue==0.12
+pyyaml

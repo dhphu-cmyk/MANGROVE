@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use MANGROVE, please cite the accompanying article and this software."
+title: "MANGROVE: retrieval-augmented, generation-assisted ranking of natural-product structures from 13C and HSQC data"
+version: 1.1.1
+doi: 10.5281/zenodo.24685609
+license: MIT
+repository-code: "https://github.com/dhphu-cmyk/MANGROVE"
+authors:
+  - family-names: Tran
+    given-names: Tu Hoai
+    affiliation: "Faculty of Chemistry, University of Science, Ho Chi Minh City; Vietnam National University Ho Chi Minh City, Viet Nam"
+  - family-names: Nguyen
+    given-names: Khanh Xuan
+    affiliation: "Faculty of Chemistry, University of Science, Ho Chi Minh City; Vietnam National University Ho Chi Minh City, Viet Nam"
+  - family-names: Le-Ngoc
+    given-names: Quoc-Huy
+    affiliation: "Aitomatic, Inc., Palo Alto, CA, USA"
+  - family-names: Nguyen
+    given-names: Ngoc Diem Doan
+    affiliation: "Faculty of Chemistry, University of Science, Ho Chi Minh City; Vietnam National University Ho Chi Minh City, Viet Nam"
+  - family-names: Nguyen
+    given-names: Nhan Trung
+    affiliation: "Faculty of Chemistry, University of Science, Ho Chi Minh City; Vietnam National University Ho Chi Minh City, Viet Nam"
+  - family-names: Dang
+    given-names: Phu Hoang
+    affiliation: "Faculty of Chemistry, University of Science, Ho Chi Minh City; Vietnam National University Ho Chi Minh City, Viet Nam"
+    orcid: "https://orcid.org/0000-0002-4989-9315"
+    email: dhphu@hcmus.edu.vn
