@@ -1,10 +1,10 @@
 {
   "title": "MANGROVE 1.1: retrieval-augmented, generation-assisted ranking of natural-product structures from 13C and HSQC data",
   "upload_type": "software",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "language": "eng",
   "license": "MIT",
-  "description": "<p>Core code of MANGROVE (Multi-source Annotation of Natural products by Generation, Retrieval and Ordering Via shift Estimation), version 1.1. MANGROVE proposes structures of natural products from a 13C peak list, optionally with HSQC and HMBC peaks, 1H shifts and the molecular formula. Candidates from a 13C retrieval library, two screening routes over an offline PubChem index and a PRISM generator fine-tuned on natural-product NMR data are scored with graph neural network predictions of 13C and 1H chemical shifts and reranked with XGBoost ranking models.</p><p>This archive contains the code used in the accompanying article submitted to Digital Discovery. The trained models and data files are archived separately.</p>",
+  "description": "<p><strong>Version 1.1.2 (usability release).</strong> Ranking code, models and benchmark scripts are unchanged from v1.1.1, the version used in the article; the commands given in v1.1.1 run as before. scripts/run_compound.py now parses its options with argparse: --help works, unknown options stop with an error, --no-2d is accepted as well as --no_2d, and the solvent label passed to PRISM can be set with --solvent (default CD3OD, as before). The help of the benchmark scripts now states every default. The options of a run are printed at the start.</p><p>Core code of MANGROVE (Multi-source Annotation of Natural products by Generation, Retrieval and Ordering Via shift Estimation), version 1.1. MANGROVE proposes structures of natural products from a 13C peak list, optionally with HSQC and HMBC peaks, 1H shifts and the molecular formula. Candidates from a 13C retrieval library, two screening routes over an offline PubChem index and a PRISM generator fine-tuned on natural-product NMR data are scored with graph neural network predictions of 13C and 1H chemical shifts and reranked with XGBoost ranking models.</p><p>This archive contains the code used in the accompanying article submitted to Digital Discovery. The trained models and data files are archived separately.</p>",
   "creators": [
     {
       "name": "Tran, Tu Hoai",

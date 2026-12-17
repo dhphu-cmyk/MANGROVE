@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use MANGROVE, please cite the accompanying article and this software."
 title: "MANGROVE: retrieval-augmented, generation-assisted ranking of natural-product structures from 13C and HSQC data"
-version: 1.1.1
+version: 1.1.2
 doi: 10.5281/zenodo.24685609
 license: MIT
 repository-code: "https://github.com/dhphu-cmyk/MANGROVE"
