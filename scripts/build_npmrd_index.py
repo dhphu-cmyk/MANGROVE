@@ -316,7 +316,7 @@ def main():
     b.add_argument("--c13-ckpt", help="δC GNN checkpoints, comma-separated (default: CKPT_C13 of mangrove/config.py)")
     b.add_argument("--jobs", type=int, default=CFG.N_WORKERS, help="worker processes (default %(default)s)")
     b.add_argument("--batch-size", type=int, default=1024, help="GNN batch size (default %(default)s)")
-    b.add_argument("--device", default="auto", help="GNN device: auto, cuda or cpu")
+    b.add_argument("--device", default="auto", help="GNN device: auto, cuda or cpu (default: %(default)s)")
     b.add_argument("--limit", type=int, help="only the first N identifiers (testing)")
     t = sub.add_parser("build-table", help="build the δC lookup table")
     t.add_argument("--input", nargs="+", required=True, help="JSON lines files {smi, a, d} (glob patterns allowed)")

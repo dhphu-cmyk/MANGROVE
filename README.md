@@ -82,7 +82,16 @@ python scripts/run_compound.py compound.json --formula            # ¹³C + HSQC
 python scripts/run_compound.py compound.json --formula --no_2d    # ¹³C + formula only
 ```
 
-The script prints the rank of the reference structure and the five best candidates with their ranking score, shift score,
+| Option | Meaning |
+|---|---|
+| `--formula` | give MANGROVE the molecular formula, computed from `"smiles"` (default: no formula) |
+| `--no-2d` (or `--no_2d`) | ¹³C shifts only, without HSQC and HMBC (default: ¹³C + HSQC + HMBC) |
+| `--fast` | keep 3,000 instead of 20,000 PubChem candidates per screening route (default: full mode) |
+| `--solvent` | solvent label passed to the PRISM generator (default `CD3OD`; `""` for none, as in the MARINA-Bench evaluation) |
+
+`python scripts/run_compound.py --help` lists the same options; an unknown option stops the script with an error. The
+environment variable `MANGROVE_JOBS` sets the number of worker processes (default 8). The options of the run are printed at
+the start. The script prints the rank of the reference structure and the five best candidates with their ranking score, shift score,
 mean absolute error and source.
 
 ## Reproducing the article

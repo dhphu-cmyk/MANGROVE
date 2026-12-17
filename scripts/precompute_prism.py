@@ -34,8 +34,8 @@ def main():
     ap.add_argument("--beam", type=int, default=CFG.PRISM_BEAM, help="beam width (default %(default)s)")
     ap.add_argument("--samples", type=int, default=CFG.PRISM_NS, help="number of sampled sequences (default %(default)s)")
     ap.add_argument("--batch-size", type=int, default=CFG.PRISM_BATCH, help="sampling batch size (default %(default)s)")
-    ap.add_argument("--device", default="auto", help="auto, cuda, xpu or cpu")
-    ap.add_argument("--shard", default="0/1", help="I/N: compounds I, I+N, I+2N, ...")
+    ap.add_argument("--device", default="auto", help="auto, cuda, xpu or cpu (default: %(default)s)")
+    ap.add_argument("--shard", default="0/1", help="I/N: compounds I, I+N, I+2N, ... (default: %(default)s, all compounds)")
     ap.add_argument("--ids", help="comma-separated NP-MRD identifiers (default: all)")
     args = ap.parse_args()
 
